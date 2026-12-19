@@ -2,7 +2,7 @@
 
 Navigation arrows and download icons use locally embedded Lucide SVGs from https://lucide.dev. Their license is included in public/assets/LUCIDE-LICENSE.txt.
 
-An animated, responsive showcase for CleanDock, built as a static site. Legal pages use bundled Markdown rendering dependencies. Product claims and download URLs come from the official CleanDock README. Screenshots and the icon are copied from that repository. The hero dock and mode selector are illustrative demos.
+An animated, responsive showcase for CleanDock, built as a static site. Legal pages use bundled Markdown rendering dependencies. Product claims and download URLs come from the official CleanDock README. Screenshots and the icon are copied from that repository. The hero dock is an illustrative demo.
 
 ## Development
 
