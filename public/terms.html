@@ -1,22 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Terms of Service — CleanDock</title>
-  <meta name="description" content="Read the current CleanDock Terms of Service from the official repository.">
-  <link rel="icon" href="/assets/cleandock.ico">
-  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vendor/markdown.css"><link rel="stylesheet" href="/terms.css">
-  <script type="module" src="/terms.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Terms — OneUI</title>
+  <meta name="description" content="The rules for using OneUI, its installers and updates.">
+  <meta name="theme-color" content="#090c13">
+  <link rel="icon" href="assets/logo.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="terms.css">
+  <script type="module" src="terms.js"></script>
 </head>
-<body>
-<a class="skip" href="#terms">Skip to terms</a>
-<header><a class="brand" href="/"><img src="/assets/cleandock.ico" width="30" height="30" alt="">CleanDock</a><nav aria-label="Main navigation"><a href="/">Home</a><a class="nav-download" href="/#download">Get CleanDock</a></nav></header>
+<body data-document="terms.md">
+<a class="skip" href="#document">Skip to content</a>
+<header>
+  <a class="brand" href="index.html"><img src="assets/logo.ico" width="30" height="30" alt="">OneUI</a>
+  <nav aria-label="Main navigation">
+    <a class="nav-explore" href="index.html">Home</a>
+    <a class="nav-page" href="terms.html" aria-current="page">Terms</a>
+    <a class="nav-page" href="privacy.html">Privacy Policy</a>
+    <a class="nav-download" href="index.html#download">Get OneUI</a>
+  </nav>
+</header>
 <main class="legal">
-  <div class="legal-heading"><div class="eyebrow">CLEANDOCK / TERMS OF SERVICE</div><a href="https://github.com/CleanDock-Org/CleanDock/blob/main/Terms%20of%20Service.md">View original on GitHub</a></div>
-  <p id="status" role="status">Loading the current terms from GitHub…</p>
-  <button id="retry" class="button" hidden>Try again</button>
-  <article id="terms" class="markdown-body" aria-label="Terms of Service" aria-busy="true"></article>
-  <noscript><p>JavaScript is required to load the latest terms. <a href="https://github.com/CleanDock-Org/CleanDock/blob/main/Terms%20of%20Service.md">Read the Terms of Service on GitHub.</a></p></noscript>
+  <section class="legal-hero">
+    <div class="eyebrow">ONEUI / LEGAL</div>
+    <h1>Terms</h1>
+    <p>The rules for using OneUI, its installers and updates.</p>
+    <div class="legal-meta">
+      <span id="effective" class="pill" hidden></span>
+    </div>
+  </section>
+  <div class="legal-layout">
+    <aside class="toc" id="toc" hidden>
+      <details id="toc-panel" open>
+        <summary>On this page</summary>
+        <nav id="toc-links" aria-label="On this page"></nav>
+      </details>
+    </aside>
+    <div class="legal-content">
+      <div class="legal-card">
+        <p id="status" role="status">Loading the latest version…</p>
+        <button id="retry" class="button primary" type="button" hidden>Try again</button>
+        <article id="document" class="prose" aria-label="Terms" aria-busy="true"></article>
+        <noscript><p>JavaScript is required to show this page. <a href="legal/terms.md">Read it as plain text.</a></p></noscript>
+      </div>
+      <a class="next-doc" href="privacy.html"><span>Read next</span><strong>Privacy Policy</strong></a>
+    </div>
+  </div>
 </main>
-<footer><a class="brand" href="/">CleanDock</a><span>Less clutter.<br>More you.</span></footer>
-</body></html>
+<footer>
+  <a class="brand" href="index.html">OneUI</a>
+  <span>Less clutter.<br>More you.</span>
+  <div><a href="https://github.com/OneUI-Team/OneUI">GitHub</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+</footer>
+</body>
+</html>
