@@ -100,29 +100,37 @@ p { color: var(--muted); }
 .demo-circle .flow-icon { width: 16px; height: 16px; }
 .icon-wifi { --icon: url("assets/wifi.svg"); }
 .icon-bluetooth { --icon: url("assets/bluetooth.svg"); }
-.demo-dock { position: relative; width: 100%; margin: 8px 0 22px; }
-.demo-dock > img:first-child { display: block; width: 100%; height: auto; }
-.demo-dock .chrome-overlay { pointer-events: none; }
-/* Each hotspot samples a 50px square centered at (x, 38) in the 898×80 capture. */
+.demo-dock {
+  position: relative; width: 100%; aspect-ratio: 898 / 80; margin: 8px 0 22px;
+}
+.demo-dock::before {
+  content: ""; position: absolute; inset: 0 9.45%;
+  border-radius: 2.7% / 25%;
+  background: linear-gradient(165deg, #ffffff26, #ffffff08), #17142c66;
+  backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: inset 0 0 0 1px #ffffff42, inset 0 1px #ffffff30, 0 6px 16px #10082940;
+}
+.demo-tray { position: absolute; inset: 0; width: 100%; pointer-events: none; }
+/* Keep the capture's coordinate system and sample only the app icons. */
 .demo-app {
   position: absolute; top: 0; height: 100%; width: calc(100% * 46 / 898);
-  left: calc((var(--x) - 23) * 100% / 898);
+  left: calc((var(--x) - 23 + 28) * 100% / 898);
   padding: 0; background: transparent; border: none;
 }
 .demo-app::before {
-  content: ""; position: absolute; left: -4.35%; top: 16.25%;
+  content: ""; position: absolute; left: -4.35%; top: 18.75%;
   width: 108.7%; aspect-ratio: 1; border-radius: 50%;
-  background: #242832 url("assets/showcase/CleanDock-Picture.png") no-repeat;
+  background: url("assets/showcase/CleanDock-Picture.png") no-repeat;
   background-size: 1796% 160%;
   background-position: calc((var(--x) - 25) * 100% / 848) 43.333%;
-  opacity: 0; transition: transform .18s ease, opacity .12s;
+  transition: transform .18s ease;
 }
 .demo-app[aria-label="Google Chrome"]::before {
-  background: #242832 url("assets/showcase/chrome.svg") center / 80% no-repeat;
+  background: #24283299 url("assets/showcase/chrome.svg") center / 80% no-repeat;
 }
 .demo-app:is(:hover,:focus-visible,:active) { z-index: 1; }
 .demo-app:is(:hover,:focus-visible,:active)::before {
-  opacity: 1; transform: translateY(-18%) scale(1.45);
+  transform: translateY(-18%) scale(1.45);
   box-shadow: 0 4px 10px #0005;
 }
 .showcase-caption { display: flex; justify-content: space-between; margin-top: 13px; color: var(--subtle); font-size: 11px; gap: 10px; }
