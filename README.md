@@ -1,18 +1,16 @@
-# CleanDock website
+# OneUI website
 
 Navigation arrows and download icons use locally embedded Lucide SVGs from https://lucide.dev. Their license is included in public/assets/LUCIDE-LICENSE.txt.
 
-An animated, responsive showcase for CleanDock, built as a static site. Legal pages use bundled Markdown rendering dependencies. Product claims and download URLs come from the official CleanDock README. Screenshots and the icon are copied from that repository. The hero dock is an illustrative demo.
+An animated, responsive showcase for OneUI, built as a static site. Legal pages use bundled Markdown rendering dependencies. Product claims and download URLs come from the official OneUI README. Screenshots and the icon are copied from that repository. The hero dock is an illustrative demo.
 
 ## Development
 
 Run `npm ci`, then `npm run dev` and visit port 4173. Edit files in `public/`. For the Python development server, open /terms.html and /privacy.html. Cloudflare Pages serves these at /terms and /privacy.
 
-## Live legal documents
+## Legal documents
 
-The Terms and Privacy links open local pages that fetch the official CleanDock repository's main branch on each visit. The exact filenames are `Terms of Service.md` and `Privacy Policy.md`. Edit these in the application repository to update the website without rebuilding it. GitHub CDN caching may briefly delay changes.
-
-Marked renders GitHub-flavored Markdown and DOMPurify sanitizes its HTML. GitHub Markdown CSS provides document styling. These dependencies and their licenses are bundled locally during the build. Headings, lists, tables, links, blockquotes and fenced code blocks are supported. Full GitHub features such as Mermaid diagrams and language-specific code highlighting are not included. A retry button and original GitHub link remain available if fetching fails. JavaScript and public access to the source repository are required.
+The Terms and Privacy Policy pages show `public/legal/terms.md` and `public/legal/privacy.md`. Edit those files and redeploy to update the pages. Marked renders the Markdown and DOMPurify sanitizes it.
 
 ## Cloudflare Workers static assets
 
