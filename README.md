@@ -21,3 +21,6 @@ For a separate Cloudflare Pages project, use framework preset None, build comman
 The download buttons use the official latest-release web-installer URL. Offline and portable downloads link to official releases. Google Fonts is optional and has local system fallbacks. Reduced-motion preferences disable animation. No analytics are included.
 
 Run `npm run build` to generate the deployable site. Publishing to Cloudflare and changing DNS are separate steps.
+## Showcase assets
+
+The homepage includes a screenshot gallery under `public/assets/showcase/`. The images are captured UI references for the current Windows build; replace them when the dock, launcher, Control Center, or appearance settings change. The Chrome badge is a local SVG overlay used in the hover showcase.

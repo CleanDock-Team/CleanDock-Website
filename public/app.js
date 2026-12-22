@@ -25,3 +25,16 @@ if (status) {
     status.textContent = descriptions[button.dataset.name];
   }));
 }
+const dockShot = document.querySelector('#dock-shot');
+if (dockShot) {
+  document.querySelectorAll('.showcase-tab').forEach(tab => tab.addEventListener('click', () => {
+    document.querySelectorAll('.showcase-tab').forEach(item => item.classList.remove('active'));
+    tab.classList.add('active');
+    dockShot.style.opacity = '0';
+    window.setTimeout(() => {
+      dockShot.src = tab.dataset.shot;
+      dockShot.alt = tab.dataset.alt;
+      dockShot.style.opacity = '1';
+    }, 140);
+  }));
+}
