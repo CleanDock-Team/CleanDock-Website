@@ -21,3 +21,6 @@ For a separate Cloudflare Pages project, use framework preset None, build comman
 The download buttons use the official latest-release web-installer URL. Offline and portable downloads link to official releases. Google Fonts is optional and has local system fallbacks. Reduced-motion preferences disable animation. No analytics are included.
 
 Run `npm run build` to generate the deployable site. Publishing to Cloudflare and changing DNS are separate steps.
+## Showcase assets
+
+The gallery in `public/assets/showcase/` uses historical CleanDock captures. Chrome overlays Brave in both dock views. Three generated Appearance previews restore clipped edges and may differ from the originals linked below them. Replace captures manually when the UI changes.

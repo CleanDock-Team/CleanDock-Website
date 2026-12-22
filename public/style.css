@@ -57,7 +57,23 @@ p { color: var(--muted); }
 .button.primary:hover { box-shadow: 0 10px 35px #a65fe753; }
 .button.secondary { color: #dcd9f5; border: 1px solid #35374b; background: #ffffff05; }
 .button.secondary:hover { background: #ffffff09; }
-.button span { font-size: 19px; line-height: 1; }
+/* Flowbite Icons outline set, https://flowbite.com/icons/ */
+.flow-icon {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -.2em;
+  flex: none;
+  background-color: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+}
+.button .flow-icon { width: 20px; height: 20px; }
+.feature-icon .flow-icon { width: 24px; height: 24px; }
+.icon-arrow-right { --icon: url("assets/flowbite/arrow-right.svg"); }
+.icon-arrow-down { --icon: url("assets/flowbite/arrow-down.svg"); }
+.icon-refresh { --icon: url("assets/flowbite/refresh.svg"); }
+.icon-download { --icon: url("assets/flowbite/download.svg"); }
+.icon-arrow-up-right-from-square { --icon: url("assets/flowbite/arrow-up-right-from-square.svg"); }
 .requirements { font-size: 12px; color: var(--subtle); margin-top: 17px; }
 .showcase { width: 100%; min-width: 0; }
 .desktop-demo { isolation: isolate; position: relative; display: flex; flex-direction: column; align-items: center; min-height: 415px; overflow: hidden; border: 1px solid #7774bc51; border-radius: 24px; background: radial-gradient(ellipse at 82% 5%,#6352bd77,transparent 60%),radial-gradient(ellipse at 15% 100%,#b85aab88,transparent 60%),linear-gradient(135deg,#1b2559,#292046 55%,#4d2552); box-shadow: 0 24px 80px #0008; }
