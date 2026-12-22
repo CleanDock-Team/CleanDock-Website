@@ -56,8 +56,22 @@
         </div>
         <div class="demo-status" id="demo-status" aria-live="polite">Select an icon to explore the dock</div>
         <div class="demo-dock" role="group" aria-label="Interactive dock">
-          <img src="assets/showcase/CleanDock-Picture.png" width="898" height="80" alt="DesktopUI dock at rest">
-          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
+          <svg class="demo-tray" viewBox="0 0 898 80" fill="none" aria-hidden="true">
+            <path stroke="#ffffff60" stroke-width="2" d="M548 17v46M434 5h30"/>
+            <g stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M561 34q14-13 28 0m-23 5q9-9 18 0m-13 5q4-4 8 0m-4 5h.1"/>
+              <path fill="white" d="M603 34h6l8-7v23l-8-7h-6Z"/>
+              <path d="M623 33q5 5 0 11m5-16q10 10 0 21"/>
+              <rect x="644" y="23" width="30" height="15" rx="4" stroke-width="2"/>
+              <path d="M677 29v3"/>
+            </g>
+            <rect x="647" y="26" width="24" height="9" rx="2" fill="#57dc8c"/>
+            <g fill="white" font-size="16" text-anchor="end">
+              <text x="659" y="56" text-anchor="middle" font-size="13">100%</text>
+              <text x="797" y="36">7:23 AM</text>
+              <text x="797" y="56" font-size="14">12/20/2026</text>
+            </g>
+          </svg>
           <button type="button" class="demo-app" data-center="91" aria-label="Start"></button>
           <button type="button" class="demo-app" data-center="137" aria-label="Launcher"></button>
           <button type="button" class="demo-app" data-center="190" aria-label="Settings"></button>
