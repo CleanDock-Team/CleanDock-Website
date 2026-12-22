@@ -1,1 +1,18 @@
-{"name":"cleandock-website","private":true,"version":"1.0.0","scripts":{"build":"node scripts/build.mjs","dev":"python3 -m http.server 4173 --directory public","predev":"node scripts/vendor.mjs"},"engines":{"node":">=22"},"dependencies":{"dompurify":"3.5.1","github-markdown-css":"5.9.0","marked":"18.4.2"}}
+{
+  "name": "cleandock-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "python3 -m http.server 4173 --directory public",
+    "predev": "node scripts/vendor.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1",
+    "github-markdown-css": "5.9.0",
+    "marked": "18.4.2"
+  }
+}
