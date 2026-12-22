@@ -23,4 +23,4 @@ The download buttons use the official latest-release web-installer URL. Offline 
 Run `npm run build` to generate the deployable site. Publishing to Cloudflare and changing DNS are separate steps.
 ## Showcase assets
 
-The homepage includes a screenshot gallery under `public/assets/showcase/`. The images are captured UI references for the current Windows build; replace them when the dock, launcher, Control Center, or appearance settings change. The Chrome badge is a local SVG overlay used in the hover showcase.
+The gallery in `public/assets/showcase/` uses historical CleanDock captures. Chrome overlays Brave in both dock views. Three generated Appearance previews restore clipped edges and may differ from the originals linked below them. Replace captures manually when the UI changes.

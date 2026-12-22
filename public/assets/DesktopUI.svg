@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>DesktopUI</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#635dfb"/><stop offset=".52" stop-color="#a34eef"/><stop offset="1" stop-color="#fc7297"/>
+    </linearGradient>
+    <radialGradient id="sky" cx=".08" cy=".06" r=".46">
+      <stop offset=".38" stop-color="#5da8fb"/><stop offset="1" stop-color="#5da8fb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="peach" cx=".99" cy=".96" r=".46">
+      <stop offset=".35" stop-color="#ffa475"/><stop offset="1" stop-color="#ffa475" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x2="1" y2="1">
+      <stop stop-color="#8139e3"/><stop offset="1" stop-color="#ac36ce"/>
+    </linearGradient>
+    <filter id="shadow" x="-.5" y="-.5" width="2" height="2">
+      <feDropShadow dy="37" stdDeviation="32" flood-opacity=".32"/>
+    </filter>
+    <filter id="type" height="2" y="-.4"><feDropShadow dy="12" stdDeviation="9" flood-opacity=".4"/></filter>
+    <rect id="tile" width="1024" height="1024" rx="222"/>
+    <path id="star" d="M0-90Q12-21 90 0Q17 14 0 90Q-13 17-90 0Q-14-16 0-90Z"/>
+  </defs>
+  <use href="#tile" fill="url(#base)"/>
+  <use href="#tile" fill="url(#sky)"/>
+  <use href="#tile" fill="url(#peach)"/>
+  <g fill="white">
+    <rect x="172" y="120" width="681" height="521" rx="90" filter="url(#shadow)"/>
+    <path d="M451 638H574L595 695H650a23 23 0 0 1 0 46H375a23 23 0 0 1 0-46H430Z"/>
+    <circle cx="237" cy="179" r="17" fill="#ff6078"/>
+    <circle cx="289" cy="179" r="17" fill="#ffbd38"/>
+    <circle cx="341" cy="179" r="17" fill="#2bd39c"/>
+    <path fill="url(#ink)" d="M358 285H418V434Q418 478 461 478Q504 478 504 434V285H564V434C564 566 358 566 358 434ZM606 285H666V531H606Z"/>
+    <use href="#star" transform="translate(885 135)" fill="#ffe26a"/>
+    <use href="#star" transform="translate(945 250) scale(.43)"/>
+    <use href="#star" transform="translate(120 610) scale(.59)"/>
+    <text x="512" y="909" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="131" textLength="694" lengthAdjust="spacingAndGlyphs" filter="url(#type)">DesktopUI</text>
+  </g>
+</svg>

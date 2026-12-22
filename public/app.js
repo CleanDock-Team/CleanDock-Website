@@ -13,28 +13,24 @@ if (toggle && nav) {
 }
 const status = document.querySelector('#demo-status');
 const descriptions = {
-  Launcher: 'Find apps and files with the OneUI launcher.',
+  Launcher: 'Find apps and files with the DesktopUI launcher.',
   Files: 'Access your files from the dock.',
   Browser: 'Launch or switch to your browser.',
   Photos: 'Keep favorite apps within reach.',
   Music: 'Control your current media session.',
-  Settings: 'Customize the dock in OneUI Settings.'
+  Settings: 'Customize the dock in DesktopUI Settings.'
 };
 if (status) {
   document.querySelectorAll('.demo-app').forEach(button => button.addEventListener('click', () => {
     status.textContent = descriptions[button.dataset.name];
   }));
 }
-const dockShot = document.querySelector('#dock-shot');
-if (dockShot) {
-  document.querySelectorAll('.showcase-tab').forEach(tab => tab.addEventListener('click', () => {
-    document.querySelectorAll('.showcase-tab').forEach(item => item.classList.remove('active'));
-    tab.classList.add('active');
-    dockShot.style.opacity = '0';
-    window.setTimeout(() => {
-      dockShot.src = tab.dataset.shot;
-      dockShot.alt = tab.dataset.alt;
-      dockShot.style.opacity = '1';
-    }, 140);
-  }));
+const captures = document.querySelectorAll('.capture');
+const controls = document.querySelectorAll('.showcase-controls button');
+function showCapture(index) {
+  captures.forEach((capture, i) => {
+    capture.hidden = i !== index;
+    controls[i].setAttribute('aria-pressed', String(i === index));
+  });
 }
+controls.forEach((button, index) => button.addEventListener('click', () => showCapture(index)));

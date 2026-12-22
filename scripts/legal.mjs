@@ -7,8 +7,8 @@ const require = createRequire(import.meta.url);
 const { marked, Renderer } = require('marked');
 const repo = 'https://github.com/OneUI-Team/OneUI/blob/main/';
 const documents = [
-  { file: 'terms', title: 'Terms', description: 'The rules for using OneUI, its installers and updates.', github: 'Terms%20of%20Service.md', next: 'privacy', nextTitle: 'Privacy Policy' },
-  { file: 'privacy', title: 'Privacy Policy', description: 'What OneUI does with your information, and the choices you have.', github: 'Privacy%20Policy.md', next: 'terms', nextTitle: 'Terms' }
+  { file: 'terms', title: 'Terms', description: 'The rules for using DesktopUI, its installers and updates.', github: 'Terms%20of%20Service.md', next: 'privacy', nextTitle: 'Privacy Policy' },
+  { file: 'privacy', title: 'Privacy Policy', description: 'What DesktopUI does with your information, and the choices you have.', github: 'Privacy%20Policy.md', next: 'terms', nextTitle: 'Terms' }
 ];
 
 function escape(value) {
@@ -37,8 +37,8 @@ function legalMarkup(doc, article, effective, contents) {
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="${escape(doc.description)}">
   <meta name="theme-color" content="#090b14">
-  <title>${escape(doc.title)} — OneUI</title>
-  <link rel="icon" href="assets/OneUI.ico" sizes="any">
+  <title>${escape(doc.title)} — DesktopUI</title>
+  <link rel="icon" href="assets/DesktopUI.svg" sizes="any">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="terms.css">
   <script src="app.js" defer></script>
@@ -48,24 +48,24 @@ function legalMarkup(doc, article, effective, contents) {
 <a class="skip" href="#document">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="36" height="36">OneUI</a>
+    <a class="brand" href="./"><img src="assets/DesktopUI.svg" alt="" width="36" height="36">DesktopUI</a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
     <nav id="main-nav" class="main-nav" aria-label="Main navigation">
       <a href="./">Home</a>
       <a href="terms.html"${doc.file === 'terms' ? ' aria-current="page"' : ''}>Terms</a>
       <a href="privacy.html"${doc.file === 'privacy' ? ' aria-current="page"' : ''}>Privacy Policy</a>
-      <a class="nav-download" href="./#download">Get OneUI <span aria-hidden="true">↗</span></a>
+      <a class="nav-download" href="./#download">Get DesktopUI <span aria-hidden="true"><i class="flow-icon icon-arrow-down" aria-hidden="true"></i></span></a>
     </nav>
   </div>
 </header>
 <main>
   <section class="legal-hero">
-    <div class="legal-eyebrow">ONEUI / LEGAL</div>
+    <div class="legal-eyebrow">DESKTOPUI / LEGAL</div>
     <h1>${escape(doc.title)}</h1>
     <p>${escape(doc.description)}</p>
     <div class="legal-meta">
       <span class="legal-pill">Effective ${escape(effective)}</span>
-      <a class="legal-pill" href="${repo + doc.github}">View on GitHub <span aria-hidden="true">↗</span></a>
+      <a class="legal-pill" href="${repo + doc.github}">View on GitHub <span aria-hidden="true"><i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
     </div>
   </section>
   <div class="legal-layout">
@@ -81,13 +81,13 @@ function legalMarkup(doc, article, effective, contents) {
       <article id="document" class="legal-card prose" aria-label="${escape(doc.title)}">
         ${article}
       </article>
-      <a class="next-doc" href="${doc.next}.html"><div><span>Read next</span><strong>${escape(doc.nextTitle)}</strong></div><span aria-hidden="true">↗</span></a>
+      <a class="next-doc" href="${doc.next}.html"><div><span>Read next</span><strong>${escape(doc.nextTitle)}</strong></div><span aria-hidden="true"><i class="flow-icon icon-arrow-right" aria-hidden="true"></i></span></a>
     </div>
   </div>
 </main>
 <footer class="site-footer"><div class="footer-inner">
-  <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="32" height="32">OneUI</a>
-  <nav aria-label="Footer navigation"><a href="https://github.com/OneUI-Team/OneUI">GitHub ↗</a><a href="https://github.com/OneUI-Team/OneUI/issues">Support ↗</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a></nav>
+  <a class="brand" href="./"><img src="assets/DesktopUI.svg" alt="" width="32" height="32">DesktopUI</a>
+  <nav aria-label="Footer navigation"><a href="https://github.com/OneUI-Team/OneUI">GitHub <i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://github.com/OneUI-Team/OneUI/issues">Support <i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a></nav>
   <span>Designed for Windows.</span>
 </div></footer>
 </body>

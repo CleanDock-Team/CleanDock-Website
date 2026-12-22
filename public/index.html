@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="OneUI is a personal, customizable desktop dock, launcher and Control Center for Windows 11.">
+  <meta name="description" content="DesktopUI is a personal, customizable desktop dock, launcher and Control Center for Windows 11.">
   <meta name="theme-color" content="#090b14">
-  <meta property="og:title" content="OneUI — Make Windows your own">
+  <meta property="og:title" content="DesktopUI — Make Windows your own">
   <meta property="og:description" content="Your apps, windows, media and everyday controls in one customizable desktop dock.">
   <meta property="og:type" content="website">
-  <title>OneUI — Make Windows your own</title>
-  <link rel="icon" href="assets/OneUI.ico" sizes="any">
+  <title>DesktopUI — Make Windows your own</title>
+  <link rel="icon" href="assets/DesktopUI.svg" sizes="any">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="showcase.css">
   <script src="app.js" defer></script>
@@ -18,14 +18,14 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="36" height="36">OneUI</a>
+    <a class="brand" href="./"><img src="assets/DesktopUI.svg" alt="" width="36" height="36">DesktopUI</a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
     <nav id="main-nav" class="main-nav" aria-label="Main navigation">
       <a href="./" aria-current="page">Home</a>
       <a href="#features">Features</a>
       <a href="terms.html">Terms</a>
       <a href="privacy.html">Privacy Policy</a>
-      <a class="nav-download" href="#download">Get OneUI <span aria-hidden="true">↗</span></a>
+      <a class="nav-download" href="#download">Get DesktopUI <span aria-hidden="true"><i class="flow-icon icon-arrow-down" aria-hidden="true"></i></span></a>
     </nav>
   </div>
 </header>
@@ -36,14 +36,14 @@
       <h1>Make Windows<br><em>your own.</em></h1>
       <p>All your apps, windows, media and everyday controls. One beautifully personal desktop experience.</p>
       <div class="actions">
-        <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true">↓</span> Download for Windows</a>
-        <a class="button secondary" href="#features">Explore features <span aria-hidden="true">↗</span></a>
+        <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download for Windows</a>
+        <a class="button secondary" href="#features">Explore features <span aria-hidden="true"><i class="flow-icon icon-arrow-down" aria-hidden="true"></i></span></a>
       </div>
       <p class="requirements">Windows 11 · 64-bit · Online installer</p>
     </div>
     <div class="showcase">
-      <div class="desktop-demo" aria-label="Interactive OneUI dock illustration">
-        <div class="demo-top"><div><img src="assets/OneUI.ico" alt="" width="21" height="21"> OneUI</div><span>Desktop</span></div>
+      <div class="desktop-demo" aria-label="Interactive DesktopUI dock illustration">
+        <div class="demo-top"><div><img src="assets/DesktopUI.svg" alt="" width="21" height="21"> DesktopUI</div><span>Desktop</span></div>
         <div class="demo-glow"></div>
         <div class="demo-center">
           <div class="demo-heading"><span class="demo-small">YOUR DESKTOP</span><strong>Less clutter.<br>More you.</strong></div>
@@ -56,7 +56,7 @@
         </div>
         <div class="demo-status" id="demo-status" aria-live="polite">Select an icon to explore the dock</div>
         <div class="demo-dock" aria-label="Interactive dock">
-          <button type="button" class="demo-app demo-launcher" data-name="Launcher" aria-label="Launcher"><img src="assets/OneUI.ico" alt="" width="42" height="42"></button>
+          <button type="button" class="demo-app demo-launcher" data-name="Launcher" aria-label="Launcher"><img src="assets/DesktopUI.svg" alt="" width="42" height="42"></button>
           <button type="button" class="demo-app demo-folder" data-name="Files" aria-label="Files"><span>▰</span></button>
           <button type="button" class="demo-app demo-browser" data-name="Browser" aria-label="Browser"><span>◎</span></button>
           <button type="button" class="demo-app demo-photos" data-name="Photos" aria-label="Photos"><span>✿</span></button>
@@ -65,23 +65,51 @@
           <button type="button" class="demo-app demo-settings" data-name="Settings" aria-label="Settings"><span>⚙</span></button>
         </div>
       </div>
-      <div class="showcase-caption"><span>OneUI dock concept</span><span>Interactive preview</span></div>
+      <div class="showcase-caption"><span>DesktopUI dock concept</span><span>Interactive preview</span></div>
     </div>
   </section>
 
   <section class="section shell dock-showcase" id="showcase">
-    <div class="section-heading"><h2>See OneUI in motion.</h2><p>The dock stays close, clear and ready when you need it.</p></div>
+    <div class="section-heading"><h2>Explore the dock.</h2><p>See how the dock changes as you hover over an app.</p></div>
     <div class="showcase-stage">
-      <div class="showcase-image-wrap">
-        <img id="dock-shot" src="assets/showcase/CleanDock-Picture.png" alt="OneUI dock at rest on a Windows desktop">
-        <span class="chrome-overlay" aria-hidden="true"><img src="assets/showcase/chrome.svg" alt=""></span>
+      <div class="screen">
+        <div class="capture dock-view">
+          <img src="assets/showcase/CleanDock-Picture.png" alt="Dock at rest">
+          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
+        </div>
+        <div class="capture dock-view" hidden>
+          <img src="assets/showcase/CleanDock-Magnified.png" alt="Hovering an app">
+          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/launcher.jpg" alt="Launcher">
+
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/control-center.jpg" alt="Control Center">
+
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/appearance-edited.png" alt="Appearance">
+          <a href="assets/showcase/appearance.jpg">View original screenshot</a>
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/sizing-edited.png" alt="Icon sizing">
+          <a href="assets/showcase/sizing.jpg">View original screenshot</a>
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/status-edited.png" alt="Indicators & status">
+          <a href="assets/showcase/status.jpg">View original screenshot</a>
+        </div>
       </div>
-      <div class="showcase-controls" role="group" aria-label="Dock screenshots">
-        <button class="showcase-tab active" type="button" data-shot="assets/showcase/CleanDock-Picture.png" data-alt="OneUI dock at rest on a Windows desktop">Dock at rest</button>
-        <button class="showcase-tab" type="button" data-shot="assets/showcase/CleanDock-Magnified.png" data-alt="OneUI dock magnifying an app while hovering">Hover an app</button>
-        <button class="showcase-tab" type="button" data-shot="assets/showcase/launcher-search-preview.png" data-alt="OneUI launcher showing an app search">Launcher</button>
-        <button class="showcase-tab" type="button" data-shot="assets/showcase/wifi-preview.png" data-alt="OneUI Control Center with wireless controls">Control Center</button>
-        <button class="showcase-tab" type="button" data-shot="assets/showcase/preferences-preview.png" data-alt="OneUI appearance settings">Appearance</button>
+      <div class="showcase-controls" role="group" aria-label="Product views">
+        <button type="button" aria-pressed="true">Dock at rest</button>
+        <button type="button" aria-pressed="false">Hovering an app</button>
+        <button type="button" aria-pressed="false">Launcher</button>
+        <button type="button" aria-pressed="false">Control Center</button>
+        <button type="button" aria-pressed="false">Appearance</button>
+        <button type="button" aria-pressed="false">Icon sizing</button>
+        <button type="button" aria-pressed="false">Indicators & status</button>
       </div>
     </div>
   </section>
@@ -94,7 +122,7 @@
         <div class="launcher-preview" aria-hidden="true">
           <div class="fake-search"><span>⌕</span> Search apps and files <kbd>Ctrl K</kbd></div>
           <div class="fake-tabs"><span>All</span><span>Apps</span><span>Files</span></div>
-          <div class="fake-result"><span class="fake-app app-purple">⚙</span><div><b>OneUI Settings</b><small>Application</small></div><span class="fake-open">↵</span></div>
+          <div class="fake-result"><span class="fake-app app-purple">⚙</span><div><b>DesktopUI Settings</b><small>Application</small></div><span class="fake-open"><i class="flow-icon icon-arrow-right" aria-hidden="true"></i></span></div>
           <div class="fake-result"><span class="fake-app app-blue">▰</span><div><b>File Explorer</b><small>Application</small></div></div>
           <div class="fake-result"><span class="fake-app app-pink">♫</span><div><b>Music</b><small>Application</small></div></div>
         </div>
@@ -119,35 +147,35 @@
     <div class="benefit-grid">
       <article class="benefit"><span class="feature-icon">⚡</span><h3>Performance conscious</h3><p>Built in Rust with adaptive refresh rates, cached artwork, low-resource settings and bounded background work.</p></article>
       <article class="benefit"><span class="feature-icon">◇</span><h3>You're in control</h3><p>Review integration permissions, system modification warnings, and recovery options in Privacy & Safety.</p></article>
-      <article class="benefit"><span class="feature-icon">↺</span><h3>Keep up to date</h3><p>Check for updates from GitHub, review What's New, and install verified release packages when you're ready.</p></article>
+      <article class="benefit"><span class="feature-icon"><i class="flow-icon icon-refresh" aria-hidden="true"></i></span><h3>Keep up to date</h3><p>Check for updates from GitHub, review What's New, and install verified release packages when you're ready.</p></article>
     </div>
   </section>
 
   <section class="shell download-section" id="download">
     <div class="download-card">
-      <img src="assets/OneUI.ico" alt="" width="78" height="78" loading="lazy">
+      <img src="assets/DesktopUI.svg" alt="" width="78" height="78" loading="lazy">
       <h2>Your next desktop starts here.</h2>
-      <p>Download OneUI for Windows 11 and make the space your own.</p>
-      <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true">↓</span> Download OneUI</a>
+      <p>Download DesktopUI for Windows 11 and make the space your own.</p>
+      <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download DesktopUI</a>
       <span class="download-file">OneUI-Web-Installer.exe · x86-64</span>
-      <a class="plain-link" href="https://github.com/OneUI-Team/OneUI/releases">All releases, offline installers & portable builds <span aria-hidden="true">↗</span></a>
+      <a class="plain-link" href="https://github.com/OneUI-Team/OneUI/releases">All releases, offline installers & portable builds <span aria-hidden="true"><i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
     </div>
   </section>
 
   <section class="section shell faq-section">
     <div class="section-heading"><h2>Good to know.</h2></div>
     <div class="faq-list">
-      <details><summary>How do I install OneUI?</summary><p>Download the web installer, open it, select Download & install, and confirm installation when setup opens. Launch OneUI from the Start menu. Windows 11 and an internet connection are required for the online installer.</p></details>
+      <details><summary>How do I install DesktopUI?</summary><p>Download the web installer, open it, select Download & install, and confirm installation when setup opens. Launch DesktopUI from the Start menu. Windows 11 and an internet connection are required for the online installer.</p></details>
       <details><summary>Can I restore the original Windows taskbar?</summary><p>Yes. Switch to Floating mode or use the desktop restoration controls in Privacy & Safety. Replacement mode is reversible. See the <a href="https://github.com/OneUI-Team/OneUI#recovery--troubleshooting">recovery instructions</a> if you need help.</p></details>
-      <details><summary>What happened to CleanDock?</summary><p>OneUI is the renamed CleanDock project. Existing users should manually install the first OneUI release, and compatible preferences are retained during upgrade.</p></details>
-      <details><summary>Where do I report problems or suggest a feature?</summary><p>Use the Issues page in OneUI or visit the <a href="https://github.com/OneUI-Team/OneUI/issues">official GitHub issue tracker</a>.</p></details>
+      <details><summary>What happened to CleanDock?</summary><p>DesktopUI is the renamed CleanDock project. Existing users should manually install the first DesktopUI release, and compatible preferences are retained during upgrade.</p></details>
+      <details><summary>Where do I report problems or suggest a feature?</summary><p>Use the Issues page in DesktopUI or visit the <a href="https://github.com/OneUI-Team/OneUI/issues">official GitHub issue tracker</a>.</p></details>
       <details><summary>Can I view the source code?</summary><p>Yes. The Rust source is available in the <a href="https://github.com/OneUI-Team/OneUI">official repository</a>. Source code use and distribution are subject to the project's <a href="https://github.com/OneUI-Team/OneUI/blob/main/LICENSE">license</a>.</p></details>
     </div>
   </section>
 </main>
 <footer class="site-footer"><div class="footer-inner">
-  <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="32" height="32">OneUI</a>
-  <nav aria-label="Footer navigation"><a href="https://github.com/OneUI-Team/OneUI">GitHub ↗</a><a href="https://github.com/OneUI-Team/OneUI/issues">Support ↗</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a></nav>
+  <a class="brand" href="./"><img src="assets/DesktopUI.svg" alt="" width="32" height="32">DesktopUI</a>
+  <nav aria-label="Footer navigation"><a href="https://github.com/OneUI-Team/OneUI">GitHub <i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://github.com/OneUI-Team/OneUI/issues">Support <i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a></nav>
   <span>Designed for Windows.</span>
 </div></footer>
 </body>
