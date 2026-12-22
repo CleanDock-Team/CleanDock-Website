@@ -49,20 +49,23 @@
           <div class="demo-heading"><span class="demo-small">YOUR DESKTOP</span><strong>Less clutter.<br>More you.</strong></div>
           <div class="demo-control">
             <div class="demo-control-title">Control Center <span>•••</span></div>
-            <div class="demo-control-grid"><div><span class="demo-circle">⌁</span><small>Wi-Fi</small></div><div><span class="demo-circle">ᛒ</span><small>Bluetooth</small></div></div>
+            <div class="demo-control-grid"><div><span class="demo-circle"><i class="flow-icon icon-wifi" aria-hidden="true"></i></span><small>Wi-Fi</small></div><div><span class="demo-circle"><i class="flow-icon icon-bluetooth" aria-hidden="true"></i></span><small>Bluetooth</small></div></div>
             <div class="demo-slider"><span>Display</span><div><i></i></div></div>
             <div class="demo-slider"><span>Sound</span><div><i></i></div></div>
           </div>
         </div>
         <div class="demo-status" id="demo-status" aria-live="polite">Select an icon to explore the dock</div>
-        <div class="demo-dock" aria-label="Interactive dock">
-          <button type="button" class="demo-app demo-launcher" data-name="Launcher" aria-label="Launcher"><img src="assets/DesktopUI.svg" alt="" width="42" height="42"></button>
-          <button type="button" class="demo-app demo-folder" data-name="Files" aria-label="Files"><span>▰</span></button>
-          <button type="button" class="demo-app demo-browser" data-name="Browser" aria-label="Browser"><span>◎</span></button>
-          <button type="button" class="demo-app demo-photos" data-name="Photos" aria-label="Photos"><span>✿</span></button>
-          <button type="button" class="demo-app demo-music" data-name="Music" aria-label="Music"><span>♫</span></button>
-          <span class="dock-divider" aria-hidden="true"></span>
-          <button type="button" class="demo-app demo-settings" data-name="Settings" aria-label="Settings"><span>⚙</span></button>
+        <div class="demo-dock" role="group" aria-label="Interactive dock">
+          <img src="assets/showcase/CleanDock-Picture.png" width="898" height="80" alt="DesktopUI dock at rest">
+          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
+          <button type="button" class="demo-app" data-center="91" aria-label="Start"></button>
+          <button type="button" class="demo-app" data-center="137" aria-label="Launcher"></button>
+          <button type="button" class="demo-app" data-center="190" aria-label="Settings"></button>
+          <button type="button" class="demo-app" data-center="254" aria-label="Google Chrome"></button>
+          <button type="button" class="demo-app" data-center="312" aria-label="Discord"></button>
+          <button type="button" class="demo-app" data-center="369" aria-label="Terminal"></button>
+          <button type="button" class="demo-app" data-center="427" aria-label="Task view"></button>
+          <button type="button" class="demo-app" data-center="484" aria-label="Recycle Bin"></button>
         </div>
       </div>
       <div class="showcase-caption"><span>DesktopUI dock concept</span><span>Interactive preview</span></div>

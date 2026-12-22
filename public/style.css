@@ -97,17 +97,34 @@ p { color: var(--muted); }
 .demo-slider i, .control-preview i { display: block; width: 74%; height: 100%; background: var(--gradient); border-radius: inherit; }
 .demo-slider:last-child i, .control-preview > div:last-child i { width: 48%; }
 .demo-status { color: #e9e1f7; font-size: 11px; text-align: center; margin: 5px 10px 8px; min-height: 18px; }
-.demo-dock { max-width: calc(100% - 24px); display: flex; align-items: center; justify-content: center; gap: clamp(5px,1vw,10px); padding: 10px; border: 1px solid #ffffff40; background: #19182d9e; border-radius: 18px; margin: 0 10px 21px; box-shadow: 0 8px 32px #0004; }
-.demo-app { display: grid; place-items: center; width: clamp(33px, 4vw, 48px); height: clamp(33px, 4vw, 48px); padding: 3px; background: #7e69d9; border: 1px solid #ffffff43; border-radius: 11px; font-size: 25px; line-height: 1; color: white; transition: transform .21s; transform-origin: bottom center; }
-.demo-app:hover,.demo-app:focus-visible { transform: translateY(-8px) scale(1.14); }
-.demo-launcher { background: #24223a; }
-.demo-launcher img { border-radius: 7px; width: 100%; height: 100%; }
-.demo-folder { background: linear-gradient(140deg,#e2bd69,#d29347); }
-.demo-browser { background: linear-gradient(140deg,#75beff,#504dc6); }
-.demo-photos { background: linear-gradient(140deg,#dc86d0,#a55cd6); }
-.demo-music { background: linear-gradient(140deg,#f17ca7,#b43f81); }
-.demo-settings { background: linear-gradient(140deg,#9299b2,#525a72); }
-.dock-divider { width: 1px; background: #ffffff42; height: 30px; margin-inline: 2px; }
+.demo-circle .flow-icon { width: 16px; height: 16px; }
+.icon-wifi { --icon: url("assets/wifi.svg"); }
+.icon-bluetooth { --icon: url("assets/bluetooth.svg"); }
+.demo-dock { position: relative; width: 100%; margin: 8px 0 22px; }
+.demo-dock > img:first-child { display: block; width: 100%; height: auto; }
+.demo-dock .chrome-overlay { pointer-events: none; }
+/* Each hotspot samples a 50px square centered at (x, 38) in the 898×80 capture. */
+.demo-app {
+  position: absolute; top: 0; height: 100%; width: calc(100% * 46 / 898);
+  left: calc((var(--x) - 23) * 100% / 898);
+  padding: 0; background: transparent; border: none;
+}
+.demo-app::before {
+  content: ""; position: absolute; left: -4.35%; top: 16.25%;
+  width: 108.7%; aspect-ratio: 1; border-radius: 50%;
+  background: #242832 url("assets/showcase/CleanDock-Picture.png") no-repeat;
+  background-size: 1796% 160%;
+  background-position: calc((var(--x) - 25) * 100% / 848) 43.333%;
+  opacity: 0; transition: transform .18s ease, opacity .12s;
+}
+.demo-app[aria-label="Google Chrome"]::before {
+  background: #242832 url("assets/showcase/chrome.svg") center / 80% no-repeat;
+}
+.demo-app:is(:hover,:focus-visible,:active) { z-index: 1; }
+.demo-app:is(:hover,:focus-visible,:active)::before {
+  opacity: 1; transform: translateY(-18%) scale(1.45);
+  box-shadow: 0 4px 10px #0005;
+}
 .showcase-caption { display: flex; justify-content: space-between; margin-top: 13px; color: var(--subtle); font-size: 11px; gap: 10px; }
 .section { padding-block: 67px; }
 .section-heading { margin-bottom: 29px; }
@@ -199,8 +216,6 @@ p { color: var(--muted); }
   .demo-control { padding: 8px; }
   .demo-control-grid small { font-size: 9px; }
   .demo-circle { width: 22px; height: 22px; }
-  .demo-dock { padding: 7px; margin-bottom: 16px; gap: 5px; }
-  .demo-app { width: 35px; height: 35px; border-radius: 9px; font-size: 21px; }
   .section { padding-block: 43px; }
   .section-heading { margin-bottom: 22px; }
   .section-heading p { font-size: 15px; }
@@ -213,5 +228,5 @@ p { color: var(--muted); }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
   .footer-inner nav { gap: 12px 17px; }
 }
-@media (max-width: 360px) { .demo-control-grid > div { padding: 5px; }.demo-control-title { font-size: 9px; }.demo-app { width: 31px; height: 31px; }.demo-dock { gap: 4px; }.demo-heading strong { font-size: 22px; } }
+@media (max-width: 360px) { .demo-control-grid > div { padding: 5px; }.demo-control-title { font-size: 9px; }.demo-heading strong { font-size: 22px; } }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
