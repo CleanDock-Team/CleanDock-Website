@@ -3,56 +3,98 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Privacy Policy — OneUI</title>
   <meta name="description" content="What OneUI does with your information, and the choices you have.">
-  <meta name="theme-color" content="#090c13">
-  <link rel="icon" href="assets/oneui.ico">
+  <meta name="theme-color" content="#090b14">
+  <title>Privacy Policy — OneUI</title>
+  <link rel="icon" href="assets/OneUI.ico" sizes="any">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="terms.css">
-  <script type="module" src="terms.js"></script>
+  <script src="app.js" defer></script>
+  <script src="terms.js" defer></script>
 </head>
-<body data-document="privacy.md">
+<body>
 <a class="skip" href="#document">Skip to content</a>
-<header>
-  <a class="brand" href="index.html"><img src="assets/oneui.ico" width="30" height="30" alt="">OneUI</a>
-  <nav aria-label="Main navigation">
-    <a class="nav-explore" href="index.html">Home</a>
-    <a class="nav-page" href="terms.html">Terms</a>
-    <a class="nav-page" href="privacy.html" aria-current="page">Privacy Policy</a>
-    <a class="nav-download" href="index.html#download">Get OneUI</a>
-  </nav>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="36" height="36">OneUI</a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="./">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a class="nav-download" href="./#download">Get OneUI <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
 </header>
-<main class="legal">
+<main>
   <section class="legal-hero">
-    <div class="eyebrow">ONEUI / LEGAL</div>
+    <div class="legal-eyebrow">ONEUI / LEGAL</div>
     <h1>Privacy Policy</h1>
     <p>What OneUI does with your information, and the choices you have.</p>
     <div class="legal-meta">
-      <span id="effective" class="pill" hidden></span>
+      <span class="legal-pill">Effective December 19, 2026</span>
+      <a class="legal-pill" href="https://github.com/OneUI-Team/OneUI/blob/main/Privacy%20Policy.md">View on GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </section>
   <div class="legal-layout">
-    <aside class="toc" id="toc" hidden>
+    <aside class="toc">
       <details id="toc-panel" open>
         <summary>On this page</summary>
-        <nav id="toc-links" aria-label="On this page"></nav>
+        <nav id="toc-links" aria-label="On this page">
+          <a href="#1-information-processed-on-your-device" class="active" aria-current="location">1. Information processed on your device</a>
+<a href="#2-internet-connections-and-third-parties">2. Internet connections and third parties</a>
+<a href="#3-support-information-sharing-and-retention">3. Support, information sharing and retention</a>
+<a href="#4-local-storage-and-your-choices">4. Local storage and your choices</a>
+<a href="#5-privacy-requests-and-policy-changes">5. Privacy requests and policy changes</a>
+        </nav>
       </details>
     </aside>
     <div class="legal-content">
-      <div class="legal-card">
-        <p id="status" role="status">Loading the latest version…</p>
-        <button id="retry" class="button primary" type="button" hidden>Try again</button>
-        <article id="document" class="prose" aria-label="Privacy Policy" aria-busy="true"></article>
-        <noscript><p>JavaScript is required to show this page. <a href="legal/privacy.md">Read it as plain text.</a></p></noscript>
-      </div>
-      <a class="next-doc" href="terms.html"><span>Read next</span><strong>Terms</strong></a>
+      <article id="document" class="legal-card prose" aria-label="Privacy Policy">
+        <p>This Privacy Policy explains how the OneUI maintainer and the OneUI software handle information. It applies to the OneUI Windows app, official installers and update service. OneUI is maintained by <a href="https://github.com/Aidenthebest6789">Aiden Sawyer</a> and <a href="https://github.com/OneUI-Team">OneUI-Team</a>.</p>
+<p>This Policy should be read together with the <a href="terms.html">OneUI Terms of Service</a>. If either document is updated, the newest published version is the version that applies.</p>
+<h2 id="1-information-processed-on-your-device">1. Information processed on your device</h2>
+<p>OneUI does not require a OneUI account. The current official application does not include advertising trackers, usage analytics or automatic crash-report uploads.</p>
+<p>To provide its features, OneUI processes the following information locally:</p>
+<ul>
+<li><strong>Preferences and pinned applications:</strong> Dock settings, layout, app names, paths and launch arguments are saved to your Windows user profile.</li>
+<li><strong>Launcher and file search:</strong> Installed and running application information, search queries, filenames and paths are used to find and launch items. File search does not index or upload file contents.</li>
+<li><strong>Window previews and media:</strong> Running window titles, previews, and available media titles, artists, playback status and artwork are used to display information and control playback.</li>
+<li><strong>System controls:</strong> Windows provides network and nearby-device information, audio, display, battery and other system status needed to operate the dock.</li>
+<li><strong>Wi-Fi passwords:</strong> A password entered into OneUI is handled temporarily in memory and passed to Windows to connect or create a network profile. OneUI does not store it in its preferences or send it to the maintainer. Windows manages saved network credentials.</li>
+<li><strong>Keyboard shortcuts:</strong> OneUI handles relevant Windows-key events to support its launcher. It does not record general keyboard input.</li>
+</ul>
+<p>These features operate on your computer. OneUI does not routinely upload preferences, searches, file information, window previews, media status or system status to the maintainer.</p>
+<h2 id="2-internet-connections-and-third-parties">2. Internet connections and third parties</h2>
+<p>The official installer and update service contact GitHub&#39;s public release service to retrieve release information, changelogs and installation files. Automatic update checks are enabled by default and can be disabled in OneUI&#39;s Updates settings.</p>
+<p>GitHub receives normal connection information, including your IP address, requested URL and application user-agent, which may include the OneUI version. GitHub processes that information under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>.</p>
+<p>Windows, installed applications and external services may process information separately when you use their features. Those services are governed by their own privacy practices. OneUI&#39;s use of third-party code and services does not give the maintainer control over their independent handling of information.</p>
+<h2 id="3-support-information-sharing-and-retention">3. Support, information sharing and retention</h2>
+<p>If you voluntarily contact OneUI support, the maintainer may receive your username or contact details, messages, screenshots, error logs and other information you choose to share. This information is used to respond to requests and improve or troubleshoot the software.</p>
+<p>Information posted in public GitHub issues or public Discord channels may be visible to others. Do not include passwords, network credentials or other sensitive personal information in public reports.</p>
+<p>GitHub and Discord operate under their own privacy policies: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> and <a href="https://discord.com/privacy">Discord</a>. Support information may be processed where those services or the maintainer operate.</p>
+<p>The maintainer does not sell personal information or use it for targeted advertising. Support information is retained only for as long as reasonably necessary for troubleshooting, support, security or legal obligations. Public posts and platform records may remain available under the relevant service&#39;s retention rules. Information may be disclosed when required by law.</p>
+<h2 id="4-local-storage-and-your-choices">4. Local storage and your choices</h2>
+<p>OneUI stores preferences, including pinned apps, at:</p>
+<p><code>%APPDATA%\OneUI\settings.toml</code></p>
+<p>Existing CleanDock profiles may continue to be used in their original directory to preserve preferences and recovery records.</p>
+<p>OneUI may also create local settings backups, taskbar recovery records and temporary installer files. Preferences remain on your computer until removed or reset and may be preserved when you upgrade or uninstall.</p>
+<p>You can disable automatic update checks, change dock preferences and choose Floating rather than Replacement mode in Settings. To remove saved data, quit and uninstall OneUI, allow it to restore the Windows taskbar, and select the option to remove saved preferences. After the taskbar is restored and the app is uninstalled, you can remove any remaining OneUI settings or backups. Do not delete recovery records while OneUI is actively replacing the taskbar. Saved Wi-Fi profiles are managed separately in Windows.</p>
+<h2 id="5-privacy-requests-and-policy-changes">5. Privacy requests and policy changes</h2>
+<p>Depending on applicable law, you may have rights to access, correct, delete or obtain personal information the maintainer holds about you, object to or restrict its use, and complain to the relevant privacy regulator.</p>
+<p>To make a privacy request, send a direct message to the OneUI maintainer through the official OneUI Discord server. If you cannot reach the maintainer there, request a private contact method through <a href="https://github.com/OneUI-Team/OneUI/issues">GitHub Issues</a>. Do not post personal information in a public issue or channel. For information held independently by GitHub or Discord, use their privacy request procedures.</p>
+<p>This Policy will be updated if OneUI&#39;s data practices change. The latest version and effective date will be published in the official repository. Where legally required, additional notice or consent will be provided before new data processing begins.</p>
+<p>The OneUI Privacy Policy is available on our <a href="https://cleandock.1chenyip.dev/privacy">official website</a> and can also be accessed directly in this repository.</p>
+
+      </article>
+      <a class="next-doc" href="terms.html"><div><span>Read next</span><strong>Terms</strong></div><span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </main>
-<footer>
-  <a class="brand" href="index.html">OneUI</a>
-  <span>Less clutter.<br>More you.</span>
-  <div><a href="https://github.com/OneUI-Team/OneUI">GitHub</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
-</footer>
+<footer class="site-footer"><div class="footer-inner">
+  <a class="brand" href="./"><img src="assets/OneUI.ico" alt="" width="32" height="32">OneUI</a>
+  <nav aria-label="Footer navigation"><a href="https://github.com/OneUI-Team/OneUI">GitHub ↗</a><a href="https://github.com/OneUI-Team/OneUI/issues">Support ↗</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a></nav>
+  <span>Designed for Windows.</span>
+</div></footer>
 </body>
 </html>
