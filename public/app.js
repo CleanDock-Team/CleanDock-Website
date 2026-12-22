@@ -12,18 +12,18 @@ if (toggle && nav) {
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); } });
 }
 const status = document.querySelector('#demo-status');
-const descriptions = {
-  Launcher: 'Find apps and files with the DesktopUI launcher.',
-  Files: 'Access your files from the dock.',
-  Browser: 'Launch or switch to your browser.',
-  Photos: 'Keep favorite apps within reach.',
-  Music: 'Control your current media session.',
-  Settings: 'Customize the dock in DesktopUI Settings.'
-};
 if (status) {
-  document.querySelectorAll('.demo-app').forEach(button => button.addEventListener('click', () => {
-    status.textContent = descriptions[button.dataset.name];
-  }));
+  const hint = status.textContent;
+  for (const button of document.querySelectorAll('.demo-app')) {
+    button.style.setProperty('--x', button.dataset.center);
+    const show = () => { status.textContent = button.getAttribute('aria-label'); };
+    const reset = () => { status.textContent = hint; };
+    button.addEventListener('pointerenter', show);
+    button.addEventListener('focus', show);
+    button.addEventListener('click', show);
+    button.addEventListener('pointerleave', reset);
+    button.addEventListener('blur', reset);
+  }
 }
 const captures = document.querySelectorAll('.capture');
 const controls = document.querySelectorAll('.showcase-controls button');
