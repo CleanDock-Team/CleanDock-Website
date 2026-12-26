@@ -10,11 +10,6 @@
 }
 .capture { position: relative; max-width: 100%; text-align: center; }
 .capture > img:first-child { display: block; max-width: 100%; max-height: clamp(210px, 39vw, 448px); margin: auto; border-radius: 10px; }
-.capture a { display: inline-block; margin-top: 8px; color: white; font-size: 14px; }
-.dock-view { width: min(100%, 980px); }
-.dock-view > img:first-child { width: 100%; height: auto; border-radius: 0; }
-.chrome-overlay { position: absolute; left: 28.34%; top: 47.5%; width: 4.45%; transform: translate(-50%, -50%); }
-.dock-view:nth-child(2) .chrome-overlay { left: 25.1%; top: 54%; width: 4.92%; }
 .showcase-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; padding: 14px; }
 .showcase-controls button { border: none; background: transparent; color: #ccd2ee; font: inherit; font-size: 14px; padding: 10px 14px; border-radius: 24px; cursor: pointer; }
 .showcase-controls button:hover { background: #ffffff14; }
