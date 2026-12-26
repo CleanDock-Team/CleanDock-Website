@@ -23,4 +23,4 @@ The download buttons use the official latest-release web-installer URL. Offline 
 Run `npm run build` to generate the deployable site. Publishing to Cloudflare and changing DNS are separate steps.
 ## Showcase assets
 
-The gallery in `public/assets/showcase/` uses historical CleanDock captures. Chrome overlays Brave in both dock views. Three generated Appearance previews restore clipped edges and may differ from the originals linked below them. Replace captures manually when the UI changes.
+The gallery in `public/assets/showcase/` uses captures of DesktopUI 0.5.32 on a plain backdrop. In the Control Center capture the network name is replaced and the media card removed. The hero dock is built from `dock-icons.png` and `dock-tray.png`, cut from the same dock. The dock was captured with a basic set of pins; the Chrome icon is the site's own drawing and the Discord icon was placed on afterwards. Replace captures manually when the UI changes.

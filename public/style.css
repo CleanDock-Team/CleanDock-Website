@@ -85,54 +85,40 @@ p { color: var(--muted); }
 .demo-heading { min-width: 0; }
 .demo-small { display: block; color: #d8d0fa; font-size: 9px; font-weight: 700; letter-spacing: .13em; margin-bottom: 12px; }
 .demo-heading strong { display: block; font-size: clamp(27px, 3.1vw, 45px); letter-spacing: -.06em; line-height: 1.1; }
-.demo-control { width: min(215px, 47%); flex-shrink: 0; padding: 13px; border: 1px solid #ffffff29; border-radius: 13px; background: #141729c9; box-shadow: 0 14px 27px #0b071c55; }
-.demo-control-title { display: flex; justify-content: space-between; gap: 6px; font-size: 10px; font-weight: 650; margin-bottom: 10px; }
-.demo-control-title span { color: var(--muted); }
-.demo-control-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-.demo-control-grid > div { background: #ffffff14; padding: 8px; border-radius: 8px; display: grid; align-items: center; gap: 5px; }
-.demo-circle { background: #7069e7; display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; font-size: 17px; }
-.demo-control-grid small { font-size: 10px; color: #e0ddee; }
-.demo-slider { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 10px; color: #c4c3da; }
-.demo-slider > div, .control-preview > div > div { height: 10px; border-radius: 9px; background: #ffffff17; overflow: hidden; }
-.demo-slider i, .control-preview i { display: block; width: 74%; height: 100%; background: var(--gradient); border-radius: inherit; }
-.demo-slider:last-child i, .control-preview > div:last-child i { width: 48%; }
+.demo-control { width: min(215px, 47%); height: auto; flex-shrink: 0; border-radius: 12px; box-shadow: 0 14px 27px #0b071c55; }
+.control-preview > div > div { height: 10px; border-radius: 9px; background: #ffffff17; overflow: hidden; }
+.control-preview i { display: block; width: 74%; height: 100%; background: var(--gradient); border-radius: inherit; }
+.control-preview > div:last-child i { width: 48%; }
 .demo-status { color: #e9e1f7; font-size: 11px; text-align: center; margin: 5px 10px 8px; min-height: 18px; }
-.demo-circle .flow-icon { width: 16px; height: 16px; }
 .icon-wifi { --icon: url("assets/wifi.svg"); }
 .icon-bluetooth { --icon: url("assets/bluetooth.svg"); }
 .demo-dock {
-  position: relative; width: 100%; aspect-ratio: 898 / 80; margin: 8px 0 22px;
+  position: relative; width: min(94%, 784px); aspect-ratio: 784 / 64; margin: 8px 0 22px;
 }
 .demo-dock::before {
-  content: ""; position: absolute; inset: 0 9.45%;
-  border-radius: 2.7% / 25%;
-  background: linear-gradient(165deg, #ffffff26, #ffffff08), #17142c66;
-  backdrop-filter: blur(16px) saturate(150%);
-  box-shadow: inset 0 0 0 1px #ffffff42, inset 0 1px #ffffff30, 0 6px 16px #10082940;
+  content: ""; position: absolute; inset: 0;
+  border-radius: 2.2% / 26%;
+  background: #1c1c1c59;
+  backdrop-filter: blur(16px);
+  box-shadow: inset 0 0 0 1px #ffffff33, 0 6px 16px #10082940;
 }
-.demo-tray { position: absolute; inset: 0; width: 100%; pointer-events: none; }
-/* Keep the capture's coordinate system and sample only the app icons. */
+.demo-tray { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+/* dock-icons.png shares the dock's 784 by 64 coordinates, 58 per icon. */
 .demo-app {
-  position: absolute; top: 0; height: 100%; width: calc(100% * 46 / 898);
-  left: calc((var(--x) - 23 + 28) * 100% / 898);
+  position: absolute; top: 0; height: 100%; width: calc(100% * 58 / 784);
+  left: calc((var(--x) - 29) * 100% / 784);
   padding: 0; background: transparent; border: none;
 }
 .demo-app::before {
-  content: ""; position: absolute; left: -4.35%; top: 18.75%;
-  width: 108.7%; aspect-ratio: 1; border-radius: 50%;
-  background: url("assets/showcase/CleanDock-Picture.png") no-repeat;
-  background-size: 1796% 160%;
-  background-position: calc((var(--x) - 25) * 100% / 848) 43.333%;
+  content: ""; position: absolute; inset: 0;
+  background: url("assets/showcase/dock-icons.png") no-repeat;
+  background-size: calc(100% * 784 / 58) 100%;
+  background-position: calc((var(--x) - 29) * 100% / 726) 0;
+  transform-origin: 50% 85%;
   transition: transform .18s ease;
 }
-.demo-app[aria-label="Google Chrome"]::before {
-  background: #24283299 url("assets/showcase/chrome.svg") center / 80% no-repeat;
-}
 .demo-app:is(:hover,:focus-visible,:active) { z-index: 1; }
-.demo-app:is(:hover,:focus-visible,:active)::before {
-  transform: translateY(-18%) scale(1.45);
-  box-shadow: 0 4px 10px #0005;
-}
+.demo-app:is(:hover,:focus-visible,:active)::before { transform: scale(1.35); }
 .showcase-caption { display: flex; justify-content: space-between; margin-top: 13px; color: var(--subtle); font-size: 11px; gap: 10px; }
 .section { padding-block: 67px; }
 .section-heading { margin-bottom: 29px; }
@@ -221,9 +207,6 @@ p { color: var(--muted); }
   .demo-center { padding: 26px 14px 17px; gap: 10px; }
   .demo-heading strong { font-size: clamp(23px,5.8vw,36px); }
   .demo-small { font-size: 8px; }
-  .demo-control { padding: 8px; }
-  .demo-control-grid small { font-size: 9px; }
-  .demo-circle { width: 22px; height: 22px; }
   .section { padding-block: 43px; }
   .section-heading { margin-bottom: 22px; }
   .section-heading p { font-size: 15px; }
@@ -236,5 +219,5 @@ p { color: var(--muted); }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
   .footer-inner nav { gap: 12px 17px; }
 }
-@media (max-width: 360px) { .demo-control-grid > div { padding: 5px; }.demo-control-title { font-size: 9px; }.demo-heading strong { font-size: 22px; } }
+@media (max-width: 360px) { .demo-heading strong { font-size: 22px; } }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }

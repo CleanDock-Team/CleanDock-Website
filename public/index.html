@@ -36,7 +36,7 @@
       <h1>Make Windows<br><em>your own.</em></h1>
       <p>All your apps, windows, media and everyday controls. One beautifully personal desktop experience.</p>
       <div class="actions">
-        <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download for Windows</a>
+        <a class="button primary" href="https://github.com/DesktopUI-Team/DesktopUI/releases/latest/download/DesktopUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download for Windows</a>
         <a class="button secondary" href="#features">Explore features <span aria-hidden="true"><i class="flow-icon icon-arrow-down" aria-hidden="true"></i></span></a>
       </div>
       <p class="requirements">Windows 11 · 64-bit · Online installer</p>
@@ -47,42 +47,23 @@
         <div class="demo-glow"></div>
         <div class="demo-center">
           <div class="demo-heading"><span class="demo-small">YOUR DESKTOP</span><strong>Less clutter.<br>More you.</strong></div>
-          <div class="demo-control">
-            <div class="demo-control-title">Control Center <span>•••</span></div>
-            <div class="demo-control-grid"><div><span class="demo-circle"><i class="flow-icon icon-wifi" aria-hidden="true"></i></span><small>Wi-Fi</small></div><div><span class="demo-circle"><i class="flow-icon icon-bluetooth" aria-hidden="true"></i></span><small>Bluetooth</small></div></div>
-            <div class="demo-slider"><span>Display</span><div><i></i></div></div>
-            <div class="demo-slider"><span>Sound</span><div><i></i></div></div>
-          </div>
+          <img class="demo-control" src="assets/showcase/control-center.png" alt="Control Center with Wi-Fi, Bluetooth, display and sound controls" width="368" height="446">
         </div>
         <div class="demo-status" id="demo-status" aria-live="polite">Select an icon to explore the dock</div>
         <div class="demo-dock" role="group" aria-label="Interactive dock">
-          <svg class="demo-tray" viewBox="0 0 898 80" fill="none" aria-hidden="true">
-            <path stroke="#ffffff60" stroke-width="2" d="M548 17v46M434 5h30"/>
-            <g stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M561 34q14-13 28 0m-23 5q9-9 18 0m-13 5q4-4 8 0m-4 5h.1"/>
-              <path fill="white" d="M603 34h6l8-7v23l-8-7h-6Z"/>
-              <path d="M623 33q5 5 0 11m5-16q10 10 0 21"/>
-              <rect x="644" y="23" width="30" height="15" rx="4" stroke-width="2"/>
-              <path d="M677 29v3"/>
-            </g>
-            <rect x="647" y="26" width="24" height="9" rx="2" fill="#57dc8c"/>
-            <g fill="white" font-size="16" text-anchor="end">
-              <text x="659" y="56" text-anchor="middle" font-size="13">100%</text>
-              <text x="797" y="36">7:23 AM</text>
-              <text x="797" y="56" font-size="14">12/20/2026</text>
-            </g>
-          </svg>
-          <button type="button" class="demo-app" data-center="91" aria-label="Start"></button>
-          <button type="button" class="demo-app" data-center="137" aria-label="Launcher"></button>
-          <button type="button" class="demo-app" data-center="190" aria-label="Settings"></button>
-          <button type="button" class="demo-app" data-center="254" aria-label="Google Chrome"></button>
-          <button type="button" class="demo-app" data-center="312" aria-label="Discord"></button>
-          <button type="button" class="demo-app" data-center="369" aria-label="Terminal"></button>
-          <button type="button" class="demo-app" data-center="427" aria-label="Task view"></button>
-          <button type="button" class="demo-app" data-center="484" aria-label="Recycle Bin"></button>
+          <img class="demo-tray" src="assets/showcase/dock-tray.png" alt="" width="784" height="64">
+          <button type="button" class="demo-app" data-center="40" aria-label="Start"></button>
+          <button type="button" class="demo-app" data-center="98" aria-label="Settings"></button>
+          <button type="button" class="demo-app" data-center="158" aria-label="File Explorer"></button>
+          <button type="button" class="demo-app" data-center="216" aria-label="Google Chrome"></button>
+          <button type="button" class="demo-app" data-center="274" aria-label="Steam"></button>
+          <button type="button" class="demo-app" data-center="332" aria-label="Discord"></button>
+          <button type="button" class="demo-app" data-center="390" aria-label="Xbox"></button>
+          <button type="button" class="demo-app" data-center="448" aria-label="Task view"></button>
+          <button type="button" class="demo-app" data-center="506" aria-label="Recycle Bin"></button>
         </div>
       </div>
-      <div class="showcase-caption"><span>DesktopUI dock concept</span><span>Interactive preview</span></div>
+      <div class="showcase-caption"><span>DesktopUI dock</span><span>Interactive preview</span></div>
     </div>
   </section>
 
@@ -90,33 +71,31 @@
     <div class="section-heading"><h2>Explore the dock.</h2><p>See how the dock changes as you hover over an app.</p></div>
     <div class="showcase-stage">
       <div class="screen">
-        <div class="capture dock-view">
-          <img src="assets/showcase/CleanDock-Picture.png" alt="Dock at rest">
-          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
-        </div>
-        <div class="capture dock-view" hidden>
-          <img src="assets/showcase/CleanDock-Magnified.png" alt="Hovering an app">
-          <img class="chrome-overlay" src="assets/showcase/chrome.svg" alt="">
+        <div class="capture">
+          <img src="assets/showcase/dock.png" alt="Dock at rest">
         </div>
         <div class="capture" hidden>
-          <img src="assets/showcase/launcher.jpg" alt="Launcher">
+          <img src="assets/showcase/dock-hover.png" alt="Hovering an app">
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/launcher.png" alt="Launcher">
 
         </div>
         <div class="capture" hidden>
-          <img src="assets/showcase/control-center.jpg" alt="Control Center">
+          <img src="assets/showcase/control-center.png" alt="Control Center">
 
         </div>
         <div class="capture" hidden>
-          <img src="assets/showcase/appearance-edited.png" alt="Appearance">
-          <a href="assets/showcase/appearance.jpg">View original screenshot</a>
+          <img src="assets/showcase/settings.png" alt="Settings">
         </div>
         <div class="capture" hidden>
-          <img src="assets/showcase/sizing-edited.png" alt="Icon sizing">
-          <a href="assets/showcase/sizing.jpg">View original screenshot</a>
+          <img src="assets/showcase/appearance.png" alt="Appearance">
         </div>
         <div class="capture" hidden>
-          <img src="assets/showcase/status-edited.png" alt="Indicators & status">
-          <a href="assets/showcase/status.jpg">View original screenshot</a>
+          <img src="assets/showcase/icon-sizing.png" alt="Icon sizing">
+        </div>
+        <div class="capture" hidden>
+          <img src="assets/showcase/indicators.png" alt="Indicators & status">
         </div>
       </div>
       <div class="showcase-controls" role="group" aria-label="Product views">
@@ -124,6 +103,7 @@
         <button type="button" aria-pressed="false">Hovering an app</button>
         <button type="button" aria-pressed="false">Launcher</button>
         <button type="button" aria-pressed="false">Control Center</button>
+        <button type="button" aria-pressed="false">Settings</button>
         <button type="button" aria-pressed="false">Appearance</button>
         <button type="button" aria-pressed="false">Icon sizing</button>
         <button type="button" aria-pressed="false">Indicators & status</button>
@@ -173,9 +153,9 @@
       <img src="assets/DesktopUI.svg" alt="" width="78" height="78" loading="lazy">
       <h2>Your next desktop starts here.</h2>
       <p>Download DesktopUI for Windows 11 and make the space your own.</p>
-      <a class="button primary" href="https://github.com/OneUI-Team/OneUI/releases/latest/download/OneUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download DesktopUI</a>
-      <span class="download-file">OneUI-Web-Installer.exe · x86-64</span>
-      <a class="plain-link" href="https://github.com/OneUI-Team/OneUI/releases">All releases, offline installers & portable builds <span aria-hidden="true"><i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+      <a class="button primary" href="https://github.com/DesktopUI-Team/DesktopUI/releases/latest/download/DesktopUI-Web-Installer.exe"><span aria-hidden="true"><i class="flow-icon icon-download" aria-hidden="true"></i></span> Download DesktopUI</a>
+      <span class="download-file">DesktopUI-Web-Installer.exe · x86-64</span>
+      <a class="plain-link" href="https://github.com/DesktopUI-Team/DesktopUI/releases">All releases, offline installers & portable builds <span aria-hidden="true"><i class="flow-icon icon-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
     </div>
   </section>
 
