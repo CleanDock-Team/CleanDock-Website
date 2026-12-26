@@ -1,4 +1,4 @@
-# DesktopUi website
+# DesktopUI website
 
 Navigation arrows and download icons use locally embedded Lucide SVGs from https://lucide.dev. Their license is included in public/assets/LUCIDE-LICENSE.txt.
 
